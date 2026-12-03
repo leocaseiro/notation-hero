@@ -1,0 +1,1 @@
+import{i as e}from"./preload-helper-DLobKl6t.js";function t(e,t,n,r){return e.addEventListener(t,n,r),()=>{e.removeEventListener(t,n,r)}}var n=e((()=>{}));export{n,t};

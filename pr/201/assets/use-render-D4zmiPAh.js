@@ -1,0 +1,1 @@
+import{i as e}from"./preload-helper-DLobKl6t.js";import{n as t,t as n}from"./useRenderElement-C5j9Icjh.js";function r(e){return t(e.defaultTagName??`div`,e,e)}var i=e((()=>{n()})),a=e((()=>{i()}));export{i as n,r,a as t};

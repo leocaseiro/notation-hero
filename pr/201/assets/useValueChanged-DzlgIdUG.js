@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./preload-helper-DLobKl6t.js";import{t as n}from"./react-CSmC2pE4.js";import{D as r,O as i}from"./owner-Xdziz5ub.js";import{n as a,t as o}from"./useIsoLayoutEffect-Bj3gUiFW.js";function s(e,t){let n=c.useRef(e),r=i(t);a(()=>{n.current!==e&&r(n.current)},[e,r]),a(()=>{n.current=e},[e])}var c,l=e((()=>{c=t(n(),1),o(),r()}));export{s as n,l as t};
